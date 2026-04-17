@@ -7,7 +7,7 @@ maven 'Maven'
 stages {  
 stage('Checkout') {  
 steps {  
-git branch: 'master', url: 'https://github.com/Samiksha201104 /MyMavenWebApp01.git'  
+git branch: 'master', url: 'https://github.com/SindhuSN500/Maventomcat.git'  
 }}  
 stage('Build') {  
 steps {  
@@ -19,7 +19,7 @@ sh 'mvn test'
 }}  
 stage('Deploy WAR') {  
 steps {  
-sh 'cp target/MymavenWebApp01.war /opt/tomcat/webapps/'  
+sh 'cp target/Maventomcat.war /opt/tomcat/webapps/'  
 }}}  
 post {   
 success {  
